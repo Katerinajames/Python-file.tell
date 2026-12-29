@@ -1,13 +1,12 @@
 
-f=open("d.txt","w")
-f.write("Hello,there")
-f.close()
+with open("d.txt", "w") as f:
+    f.write("Hello,there")
 
 print("--------------------------")
-f=open("d.txt","r") 
-k=f.read(3)
-print(k)
-print("---------------------")
-g=f.tell()
-print(g)
-f.close()
+
+with open("d.txt", "r") as f:
+    text = f.read(3)
+    print(text)
+    print("---------------------")
+    position = f.tell()
+    print(position)
